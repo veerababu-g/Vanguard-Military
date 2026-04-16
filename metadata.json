@@ -1,0 +1,6 @@
+{
+  "name": "Vanguard Military Asset Management",
+  "description": "A comprehensive tactical system for tracking vehicles, weapons, and ammunition across multiple military bases with role-based access control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
